@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc8dd,50:cdb4db,100:a2d2ff&height=200&text=Code%20%E2%80%A2%20Learn%20%E2%80%A2%20Build&fontColor=4a3b6b&fontSize=40" alt="Code, learn, build" />
+  <img src="banner.png" alt="Subhradip Sen: you never fail until you stop trying" width="100%"/>
 </p>
 
 <h1 align="center">🌸 Hi 👋, I'm Subhradip Sen 🌸</h1>
@@ -115,4 +115,4 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=IamSubhradipSen&label=Profile%20views&color=ff8fab&style=for-the-badge)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a2d2ff,50:cdb4db,100:ffc8dd&height=110&section=footer" alt="" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7ea896&height=110&section=footer" alt="" width="100%"/>
