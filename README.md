@@ -1,16 +1,16 @@
-## Hi there 👋
+Metro map of my skills: frontend, backend, data and tools
 
-<!--
-**IamSubhradipSen/IamSubhradipSen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚉 About this route
 
-Here are some ideas to get you started:
+I build web apps from the first screen to the database. Currently learning something new.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎫 Featured stops
+
+Stop	Project	What it does	Line
+01	Project One	One clear sentence about the problem it solves	🟡 🟢
+02	Project Two	One clear sentence about the problem it solves	🟢 🔴
+03	Project Three	One clear sentence about the problem it solves	🟡 🔴
+
+📮 Change here for
+
+Email · LinkedIn · Website
