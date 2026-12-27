@@ -101,15 +101,17 @@
 
 ## 🧁 GitHub Trophies
 
-<img src="https://github-profile-trophy.vercel.app/?username=IamSubhradipSen&theme=flat&no-bg=true&column=4&margin-w=8" alt="GitHub card" />
+<img src="https://github-trophies.vercel.app/?username=IamSubhradipSen&theme=flat&column=4&margin-w=8&no-bg=true" alt="GitHub trophies" />
 
 ## 🌷 Random Dev Quote
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="GitHub card" />
 
-## 🍡 Top Contributed Repos
+## 🍡 Top Repos
 
-<img src="https://github-contributor-stats.vercel.app/api?username=IamSubhradipSen&limit=5&theme=buefy&combine_all_yearly_contributions=true" alt="GitHub card" />
+[![Student Performance System](https://img.shields.io/badge/Student_Performance_System-ffafcc?style=for-the-badge&logo=github&logoColor=4a3b6b)](https://github.com/IamSubhradipSen/AI-Powered-Smart-Student-Performance-Prediction-LearningAnalytics-Teacher-Feedback-Management-System)
+[![Page Replacement Simulator](https://img.shields.io/badge/Page_Replacement_Simulator-cdb4db?style=for-the-badge&logo=github&logoColor=4a3b6b)](https://github.com/IamSubhradipSen/OS-Projects)
+[![CPP with DSA](https://img.shields.io/badge/CPP_with_DSA-a2d2ff?style=for-the-badge&logo=github&logoColor=4a3b6b)](https://github.com/IamSubhradipSen/CPP_PROGRAMING-WITH-DSA)
 
 ![Profile views](https://komarev.com/ghpvc/?username=IamSubhradipSen&label=Profile%20views&color=ff8fab&style=for-the-badge)
 
